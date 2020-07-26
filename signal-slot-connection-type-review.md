@@ -7,14 +7,7 @@ int main(int argc, char *argv[])
     Listener *listener=new Listener();
     QObject::connect(worker,SIGNAL(DoWork(QString)),listener,SLOT(Print(QString)),Qt::AutoConnection);
     QObject::connect(worker2,SIGNAL(DoWork(QString)),listener,SLOT(Print(QString)),Qt::AutoConnection);
-qDebug()<<"auto sample";
-//    QObject::connect(worker,SIGNAL(DoWork(QString)),listener,SLOT(Print(QString)),Qt::DirectConnection);
-//    QObject::connect(worker2,SIGNAL(DoWork(QString)),listener,SLOT(Print(QString)),Qt::DirectConnection);
-//    QObject::connect(worker,SIGNAL(DoWork(QString)),listener,SLOT(Print(QString)),Qt::QueuedConnection);
-//    QObject::connect(worker2,SIGNAL(DoWork(QString)),listener,SLOT(Print(QString)),Qt::QueuedConnection);
-//    QObject::connect(worker,SIGNAL(DoWork(QString)),listener,SLOT(Print(QString)),Qt::BlockingQueuedConnection);
-//    QObject::connect(worker2,SIGNAL(DoWork(QString)),listener,SLOT(Print(QString)),Qt::BlockingQueuedConnection);
-
+    qDebug()<<"auto sample";
     bool result= QThreadPool::globalInstance()->tryStart(worker);
     result= QThreadPool::globalInstance()->tryStart(worker2);
 
