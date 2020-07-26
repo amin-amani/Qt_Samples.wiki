@@ -40,3 +40,16 @@ print end
 delete worker
 delete worker
 ```
+DirectConnection
+```
+work start 0x7f19d8a9c700
+work start 0x7f19d829b700
+work done 0x7f19d8a9c700
+print start
+work done 0x7f19d829b700
+print start
+print end
+print end
+delete worker
+delete worker
+```
