@@ -66,7 +66,7 @@ delete worker
 print end
 delete worker
 ```
-no connection
+no connection or uniq
 ```
 work start 0x7feb02cee700
 work start 0x7feb024ed700
