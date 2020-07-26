@@ -40,16 +40,16 @@ print end
 delete worker
 delete worker
 ```
-DirectConnection
+QueuedConnection
 ```
-work start 0x7f19d8a9c700
-work start 0x7f19d829b700
-work done 0x7f19d8a9c700
+work start 0x7f2e684b9700
+work start 0x7f2e67cb8700
+work done 0x7f2e684b9700
+work done 0x7f2e67cb8700
+delete worker
 print start
-work done 0x7f19d829b700
+delete worker
+print end
 print start
 print end
-print end
-delete worker
-delete worker
 ```
