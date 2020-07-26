@@ -27,3 +27,16 @@ print end
 print start
 print end
 ```
+DirectConnection
+```
+work start 0x7f16b3c87700
+work start 0x7f16b3486700
+work done 0x7f16b3c87700
+work done 0x7f16b3486700
+print start
+print start
+print end
+print end
+delete worker
+delete worker
+```
