@@ -53,3 +53,16 @@ print end
 print start
 print end
 ```
+BlockingQueuedConnection
+```
+work start 0x7fd0217d7700
+work start 0x7fd020fd6700
+work done 0x7fd0217d7700
+print start
+work done 0x7fd020fd6700
+print end
+print start
+delete worker
+print end
+delete worker
+```
