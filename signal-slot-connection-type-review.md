@@ -66,3 +66,16 @@ delete worker
 print end
 delete worker
 ```
+no connection
+```
+work start 0x7feb02cee700
+work start 0x7feb024ed700
+work done 0x7feb02cee700
+work done 0x7feb024ed700
+delete worker
+delete worker
+print start
+print end
+print start
+print end
+```
