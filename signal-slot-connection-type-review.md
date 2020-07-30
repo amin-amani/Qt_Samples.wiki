@@ -1,3 +1,4 @@
+
 ```
 int main(int argc, char *argv[])
 {
@@ -14,6 +15,14 @@ int main(int argc, char *argv[])
     return a.exec();
 }
 ```
+in c++ 11 or greater to avoid write types in connection style code use this definition
+```
+#define QSIGNAL(OBJ,FUNC) OBJ ,[&](){ \
+typedef std::remove_reference<decltype(*(OBJ))>::type Type; \
+return &Type::FUNC; }()
+```
+```
+you can use automatic connection type when you want disconnecting after receiver deletation.
 auto connection result
 ```
 work start 0x7f74d0396700
@@ -40,6 +49,7 @@ print end
 delete worker
 delete worker
 ```
+you can use Queued connection type when you need thread affinity
 QueuedConnection
 ```
 work start 0x7f2e684b9700
