@@ -1,5 +1,5 @@
 
-cd to binary location
+open qt console from windows  menu . change directory to binary location
 ```
 cd  C:\Users\Amin\Desktop\DEPLOY
 ```
