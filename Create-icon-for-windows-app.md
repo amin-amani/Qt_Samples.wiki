@@ -1,3 +1,4 @@
+in orther to create icon for your app copy your .ico file into project directory.
 first of all create qt5app.rc file contains these:
 ```
 IDI_ICON1               ICON    "app.ico"
