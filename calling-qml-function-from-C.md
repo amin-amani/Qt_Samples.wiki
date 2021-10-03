@@ -1,11 +1,16 @@
-in the main function simply add these lines on include part
-````
+
+# C++ and QML integeration
+
+```
 #include <QtQuick/qquickview.h>
 #include <QGuiApplication>
 #include <QtQml/QQmlEngine>
 #include <QtQml/QQmlContext>
+
 ```
+
 use the below code inside the main function to setup the root object
+
 ```
 QQuickView view;
     view.engine()->rootContext()->setContextProperty("ui", &ui);
