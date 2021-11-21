@@ -13,6 +13,9 @@ this command create folder Named DistributionKit folder use this to create insta
 
 
 ref:
+
 https://muhammetkucuk.com/qt-deployment-with-cmake-for-automation/
+
 https://evileg.com/en/post/600/
+
 https://stackoverflow.com/questions/62492262/create-executable-from-linux-using-qt-5-c-and-opencv
